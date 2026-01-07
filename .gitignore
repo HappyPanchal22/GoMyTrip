@@ -1,0 +1,18 @@
+# 1. Security (NEVER upload these)
+.env
+.streamlit/config.toml
+
+# 2. Python Virtual Environment (Huge folder, do not upload)
+venv/
+env/
+.venv/
+
+# 3. Python Cache (Junk files)
+__pycache__/
+*.py[cod]
+
+# 4. OS System Files
+.DS_Store
+Thumbs.db
+
+test.py
